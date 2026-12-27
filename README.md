@@ -2,7 +2,7 @@
 
 An end-to-end Machine Learning web application that predicts loan default probability and explains individual risk drivers in real time using **XGBoost**, **SHAP**, and **Streamlit**.
 
-**Live Demo:** *(Add your Streamlit Cloud URL here after deploying)*
+**Live Demo:** *(https://credit-risk-predictor-byewgdrry3rj2gavezkbqp.streamlit.app/)*
 
 ## Project Overview
 This project builds a leakage-safe binary classification pipeline on the Kaggle **Credit Risk Dataset** (32,581 rows, ~21.8% default rate) to help assess whether a loan applicant is likely to repay or default.
